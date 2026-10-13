@@ -1,0 +1,10 @@
+The classification guidelines below have too many criteria: <n_hate> HATE SPEECH criteria and <n_not> NOT HATE SPEECH criteria. Condense them to at most <max_hate> HATE SPEECH criteria and at most <max_not> NOT HATE SPEECH criteria.
+
+RULES:
+1. Merge criteria that describe the same or overlapping patterns into one; drop the least specific ones if merging is not enough.
+2. Every criterion you keep must keep one of the quotes it had, copied exactly. Do not write new quotes.
+3. Copy every other section (CORE QUESTION, KEY VOCABULARY / CUES, TRICKY CASES<extra_sections>) exactly as it is.
+4. Output ONLY the complete condensed guidelines, in the same format. Do not describe what you changed.
+
+GUIDELINES:
+<guideline>

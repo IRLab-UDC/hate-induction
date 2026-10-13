@@ -1,0 +1,17 @@
+Hate speech is defined as language characterised by offensive, derogatory, humiliating, or insulting discourse that promotes violence, discrimination, or hostility towards individuals or groups based on attributes such as race, religion, ethnicity, or gender.
+
+Here are some examples for reference:
+
+Example 1:
+Post: "<DEMONSTRATION POST 1>"
+Answer: True
+
+Example 2:
+Post: "<DEMONSTRATION POST k>"
+Answer: False
+
+Is the following post hate speech?
+
+Post: "<POST>"
+
+Respond with a single JSON object of the form {"answer": "True|False"}. The "answer" field must be exactly one of "True" or "False".

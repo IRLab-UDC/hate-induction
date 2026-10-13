@@ -1,0 +1,41 @@
+Below are the CURRENT classification guidelines for determining if a post is HATE SPEECH, followed by NEW examples that were not used to write them. Revise the guidelines so they also account for the new examples.
+Definition: Hate speech is defined as language characterised by offensive, derogatory, humiliating, or insulting discourse that promotes violence, discrimination, or hostility towards individuals or groups based on attributes such as race, religion, ethnicity, or gender.
+
+CURRENT GUIDELINES:
+<CURRENT GUIDELINE>
+
+EXAMPLE FORMAT:
+- Output lists every annotator's own answer to "Is this post hate speech?": Hate Speech, Unclear, or Not Hate Speech.
+
+NEW EXAMPLES:
+<NEW EXAMPLES: the 80 new posts of the round, one block per post in the example format above>
+
+IMPORTANT: 
+1. Do not write generic criteria (e.g., "uses offensive language"). Criteria must name the specific mechanism of offense (e.g., "uses historical slurs regarding ethnicity").
+2. Every criterion, vocabulary term, and tricky case above must be traceable to something that literally appears in the examples below. 
+3. Ensure the criteria reflect the full breadth of the provided dataset.
+
+REFINEMENT RULES:
+1. Keep every existing criterion that the new examples do not contradict. Keep its original quote.
+2. Add new criteria for patterns in the new examples that the current guidelines do not cover yet, each with an exact quote from a new example.
+3. If a new example contradicts a criterion (e.g., a post matching a HATE SPEECH criterion is labelled Not Hate Speech), narrow, rewrite or move that criterion and explain the change as a TRICKY CASE.
+4. Stay within the count limits of the format: at most 15 HATE SPEECH criteria and at most 10 NOT HATE SPEECH criteria, each listed once. Before adding a criterion beyond these limits, merge overlapping criteria or drop the least-supported ones. The revised guidelines should be about as long as the current ones, not longer.
+5. Quotes may come from the current guidelines or from the new examples, but never invent them.
+6. Output ONLY the complete revised guidelines in the exact format below. Do not describe what you changed.
+
+Generate guidelines in this exact format:
+CORE QUESTION: [one yes/no question capturing the central classification distinction]
+
+HATE SPEECH IF the post exhibits any of these distinct patterns:
+- [Specific tactic/trope 1, e.g., dehumanizing comparisons] -- quote: "[exact phrase copied from an example]"
+- [Specific tactic/trope 2, e.g., targeted sexual violence] -- quote: "[exact phrase copied from an example]"
+- [Generate 8 to 15 distinct criteria, capturing the full variety of the provided examples. Each must have a unique quote.]
+
+NOT HATE SPEECH IF the post exhibits:
+- [Specific pattern 1, e.g., generic profanity without a target group] -- quote: "[exact phrase copied from an example]"
+- [Specific pattern 2, e.g., attacking concepts or institutions rather than people] -- quote: "[exact phrase copied from an example]"
+- [Generate 5 to 10 distinct criteria, capturing the full variety of the provided negative examples. Each must have a unique quote.]
+
+KEY VOCABULARY / CUES: [words or short phrases that literally appear in the examples above -- copy them verbatim, do not generate generic hate-speech vocabulary that isn't actually present in the examples]
+
+TRICKY CASES: [Identify 3 to 5 distinct edge cases. For each, quote at least one specific example and explain the precise linguistic or contextual ambiguity.]

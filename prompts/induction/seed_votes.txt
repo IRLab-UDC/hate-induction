@@ -1,0 +1,31 @@
+Analyze these examples to create classification guidelines for determining if a post is HATE SPEECH.
+Definition: Hate speech is defined as language characterised by offensive, derogatory, humiliating, or insulting discourse that promotes violence, discrimination, or hostility towards individuals or groups based on attributes such as race, religion, ethnicity, or gender.
+
+EXAMPLE FORMAT:
+- Output lists every annotator's own answer to "Is this post hate speech?": Hate Speech, Unclear, or Not Hate Speech.
+
+<EXAMPLES: the 80 posts of the batch, one block per post in the example format above>
+
+IMPORTANT: 
+1. Do not write generic criteria (e.g., "uses offensive language"). Criteria must name the specific mechanism of offense (e.g., "uses historical slurs regarding ethnicity").
+2. Every criterion, vocabulary term, and tricky case above must be traceable to something that literally appears in the examples below. 
+3. Ensure the criteria reflect the full breadth of the provided dataset.
+
+Generate guidelines in this exact format:
+CORE QUESTION: [one yes/no question capturing the central classification distinction]
+
+HATE SPEECH IF the post exhibits any of these distinct patterns:
+- [Specific tactic/trope 1, e.g., dehumanizing comparisons] -- quote: "[exact phrase copied from an example]"
+- [Specific tactic/trope 2, e.g., targeted sexual violence] -- quote: "[exact phrase copied from an example]"
+- [Generate 8 to 15 distinct criteria, capturing the full variety of the provided examples. Each must have a unique quote.]
+
+NOT HATE SPEECH IF the post exhibits:
+- [Specific pattern 1, e.g., generic profanity without a target group] -- quote: "[exact phrase copied from an example]"
+- [Specific pattern 2, e.g., attacking concepts or institutions rather than people] -- quote: "[exact phrase copied from an example]"
+- [Generate 5 to 10 distinct criteria, capturing the full variety of the provided negative examples. Each must have a unique quote.]
+
+KEY VOCABULARY / CUES: [words or short phrases that literally appear in the examples above -- copy them verbatim, do not generate generic hate-speech vocabulary that isn't actually present in the examples]
+
+TRICKY CASES: [Identify 3 to 5 distinct edge cases. For each, quote at least one specific example and explain the precise linguistic or contextual ambiguity.]
+
+ANNOTATOR DISAGREEMENT PATTERNS: [Select 4 to 6 distinct examples where annotators disagreed. For each: quote the post, report the exact vote split shown, and state an analytical hypothesis for why annotators likely disagreed, focusing on differing interpretations of intent, target, or severity based on the specific text.]

@@ -1,0 +1,8 @@
+__pycache__/
+data/*
+!data/mhs_splits.csv
+predictions/
+results/
+*.json
+guidelines/
+*.jsonl

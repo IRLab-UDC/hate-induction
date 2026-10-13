@@ -1,0 +1,12 @@
+Hate speech is defined as language characterised by offensive, derogatory, humiliating, or insulting discourse that promotes violence, discrimination, or hostility towards individuals or groups based on attributes such as race, religion, ethnicity, or gender.
+
+Use the following classification guideline, which was induced from human annotation examples, as the annotation policy for this task.
+
+INDUCED HATE SPEECH CLASSIFICATION GUIDELINE:
+<INDUCED GUIDELINE>
+
+Is the following post hate speech?
+
+Post: "<POST>"
+
+Respond with a single JSON object of the form {"answer": "True|False"}. The "answer" field must be exactly one of "True" or "False".
